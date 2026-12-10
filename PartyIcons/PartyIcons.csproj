@@ -1,11 +1,12 @@
-﻿<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+﻿<Project Sdk="Dalamud.CN.NET.Sdk/15.0.0">
     <PropertyGroup>
-        <Authors>shdwp, abashby, nebel</Authors>
+        <Authors>shdwp, abashby, nebel, llcat11（汉化）</Authors>
         <Company>shdwp</Company>
         <Description>PartyIcons plugin</Description>
         <Copyright>shdwp 2021</Copyright>
         <PackageProjectUrl>https://github.com/nebel/xivPartyIcons</PackageProjectUrl>
         <Version>1.2.3.5</Version>
+        <AssemblyName>PartyIconsCN</AssemblyName>
     </PropertyGroup>
 
     <ItemGroup>
