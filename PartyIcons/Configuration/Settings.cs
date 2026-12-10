@@ -93,7 +93,7 @@ public class Settings : IPluginConfiguration
         Settings? config = null;
 
         try {
-            var configFileInfo = Service.PluginInterface.ConfigFile;
+            var configFileInfo = GetSharedConfigFile();
 
             if (configFileInfo.Exists) {
                 var reader = new StreamReader(configFileInfo.FullName);
@@ -164,8 +164,16 @@ public class Settings : IPluginConfiguration
 
     public void Save()
     {
-        Service.PluginInterface.SavePluginConfig(this);
+        File.WriteAllText(GetSharedConfigFile().FullName, JsonConvert.SerializeObject(this, Formatting.Indented));
         OnSave?.Invoke();
+    }
+
+    // 汉化版与原版共用同一份配置，保证设置互通
+    private static FileInfo GetSharedConfigFile()
+    {
+        var configDirectory = Service.PluginInterface.ConfigFile.DirectoryName!;
+
+        return new FileInfo(Path.Combine(configDirectory, "PartyIcons.json"));
     }
 
     private static int GetConfigFileVersion(string fileText)
