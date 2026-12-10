@@ -4,7 +4,7 @@
   "Punchline": "用职业图标、职能位置等替换名称",
   "Description": "根据当前内容调整玩家铭牌。例如，您可以显示团队位置（通过监听聊天自动分配）、职业图标或带有职业图标的名称。",
   "InternalName": "PartyIconsCN",
-  "RepoUrl": "https://github.com/nebel/xivPartyIcons",
+  "RepoUrl": "https://github.com/llcat11/xivPartyIcons",
   "Tags": [
     "UI"
   ]
